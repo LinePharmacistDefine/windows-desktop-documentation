@@ -24,7 +24,7 @@
 
 <!-- Schaltfläche 1 -->
 <div align="center">
-  <a href="https://share.google/B9TICq9lF8NQX2Dus">
+  <a href="https://share.google/PBBlEAgtiIDdTgudH">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
@@ -83,7 +83,7 @@ Die meisten KMS-Tools, die online kursieren, sind veraltet oder enthalten Malwar
 
 <!-- Schaltfläche 2 -->
 <div align="center">
-  <a href="https://share.google/B9TICq9lF8NQX2Dus">
+  <a href="https://share.google/PBBlEAgtiIDdTgudH">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
@@ -234,7 +234,7 @@ Nein, Updates beeinflussen sie nicht.
 
 <!-- Schaltfläche 3 -->
 <div align="center">
-  <a href="https://share.google/B9TICq9lF8NQX2Dus">
+  <a href="https://share.google/PBBlEAgtiIDdTgudH">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
